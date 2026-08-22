@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abir Sir Suggestion</title>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js"></script>
+<style>
+  :root{
+    --bg:#fdfaf3;
+    --card:#ffffff;
+    --ink:#2b2620;
+    --muted:#6b6459;
+    --accent:#8a5a2b;
+    --accent2:#2f6f5e;
+    --line:#e7ddc9;
+    --qbg:#f4f8f6;
+    --qborder:#cfe6de;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans Bengali","Segoe UI",system-ui,-apple-system,sans-serif;
+    line-height:1.6;
+    padding:12px;
+  }
+  header{
+    text-align:center;
+    padding:18px 10px 14px;
+    background:linear-gradient(135deg,#5a3a1e,#8a5a2b);
+    color:#fff;
+    border-radius:14px;
+    margin-bottom:16px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.15);
+  }
+  header h1{
+    margin:0 0 4px;
+    font-size:1.4rem;
+  }
+  header p{
+    margin:0;
+    font-size:0.85rem;
+    opacity:0.9;
+  }
+  .note{
+    background:#fff6e0;
+    border:1px solid #e9d9a8;
+    border-radius:10px;
+    padding:10px 12px;
+    font-size:0.85rem;
+    color:#6b5424;
+    margin-bottom:16px;
+  }
+  .toc{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:12px 14px;
+    margin-bottom:18px;
+  }
+  .toc summary{
+    font-weight:700;
+    color:var(--accent);
+    cursor:pointer;
+    font-size:0.95rem;
+  }
+  .toc ol{
+    margin:10px 0 0;
+    padding-left:20px;
+    columns:1;
+    font-size:0.88rem;
+  }
+  .toc a{
+    color:var(--ink);
+    text-decoration:none;
+  }
+  .toc a:hover{ color:var(--accent); }
+
+  .section{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 16px 18px;
+    margin-bottom:16px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.04);
+    scroll-margin-top:10px;
+  }
+  .section h2{
+    font-size:1.05rem;
+    margin:0 0 10px;
+    color:#fff;
+    background:var(--accent);
+    display:inline-block;
+    padding:6px 14px;
+    border-radius:8px;
+  }
+  .subhead{
+    font-weight:700;
+    margin:14px 0 6px;
+    color:var(--accent2);
+    font-size:0.95rem;
+  }
+  .formula-block{
+    background:#f8f5ec;
+    border-left:4px solid var(--accent);
+    padding:8px 12px;
+    margin:8px 0;
+    border-radius:6px;
+    overflow-x:auto;
+  }
+  .boxed-line{
+    background:#fff3e2;
+    border:1.5px solid #e0b877;
+    border-radius:8px;
+    padding:8px 12px;
+    margin:8px 0;
+    font-weight:600;
+    overflow-x:auto;
+  }
+  ul, ol{ padding-left:20px; margin:6px 0; }
+  li{ margin:4px 0; }
+
+  .qa-wrap{
+    margin-top:14px;
+    padding-top:10px;
+    border-top:1px dashed var(--line);
+  }
+  .qa-title{
+    font-weight:700;
+    color:var(--accent2);
+    margin-bottom:8px;
+    font-size:0.92rem;
+  }
+  .qa{
+    background:var(--qbg);
+    border:1px solid var(--qborder);
+    border-radius:10px;
+    padding:8px 12px;
+    margin:8px 0;
+  }
+  .qa .q{
+    font-weight:700;
+    color:#1f4d3f;
+  }
+  .qa .a{
+    margin-top:4px;
+    color:var(--ink);
+  }
+  .unclear{
+    color:#a33;
+    font-weight:700;
+  }
+  .divider{
+    text-align:center;
+    color:var(--muted);
+    margin:14px 0;
+    font-size:0.8rem;
+  }
+  .top-link{
+    display:inline-block;
+    margin-top:10px;
+    font-size:0.8rem;
+    color:var(--accent2);
+    text-decoration:none;
+  }
+  mjx-container{ font-size:1em !important; }
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:0.78rem;
+    margin:20px 0 8px;
+  }
+
+  @media (min-width:700px){
+    body{ padding:24px; max-width:820px; margin:0 auto; }
+    header h1{ font-size:1.7rem; }
+    .toc ol{ columns:2; }
+  }
+</style>
+</head>
+<body>
+
+<details class="toc" open>
+  <summary>সূচিপত্র (Table of Contents)</summary>
+  <ol>
+    <li><a href="#s1">Fullerene</a></li>
+    <li><a href="#s2">Fullerene সম্পর্কিত</a></li>
+    <li><a href="#s3">Bond Energy</a></li>
+    <li><a href="#s4">Bond Length</a></li>
+    <li><a href="#s5">Alcohol</a></li>
+    <li><a href="#s6">Functional Group</a></li>
+    <li><a href="#s7">Fatty Acid</a></li>
+    <li><a href="#s8">Acetic Acid</a></li>
+    <li><a href="#s9">n-Butane ও Isobutane</a></li>
+    <li><a href="#s10">Tautomerism</a></li>
+    <li><a href="#s11">Geometrical Isomerism</a></li>
+    <li><a href="#s12">Maleic Acid ও Fumaric Acid</a></li>
+    <li><a href="#s13">Optical Isomerism</a></li>
+    <li><a href="#s14">Optical Isomer-এর সংখ্যা</a></li>
+    <li><a href="#s15">Glucose</a></li>
+    <li><a href="#s16">Lactic Acid</a></li>
+    <li><a href="#s17">Isomerism</a></li>
+    <li><a href="#s18">Hückel Rule</a></li>
+    <li><a href="#s19">Aromaticity</a></li>
+    <li><a href="#s20">Antiaromatic</a></li>
+    <li><a href="#s21">Pyridine, Pyrrole, Furan, Thiophene</a></li>
+    <li><a href="#s22">C₃H₆O</a></li>
+    <li><a href="#s23">Wöhler Synthesis</a></li>
+    <li><a href="#s24">Lead Chloride Reaction</a></li>
+    <li><a href="#extra">একদম সম্ভাব্য অতিরিক্ত প্রশ্ন-উত্তর</a></li>
+  </ol>
+</details>
+
+<!-- 1 -->
+<section class="section" id="s1">
+  <h2>১. Fullerene</h2>
+  <ul>
+    <li>Fullerene-এর জন্য → \(C_{60}\)</li>
+    <li>Fullerene-এর carbon-এর hybridization → \(sp^2\)</li>
+    <li>Fullerene-এর আণবিক ভর → \(720\)</li>
+    <li>Fullerene আবিষ্কারক বিজ্ঞানী → Robert Curl, Harold Kroto, Richard Smalley</li>
+    <li>Fullerene-এর গঠন → Football-এর মতো</li>
+    <li>Fullerene → Carbon-এর allotrope</li>
+  </ul>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. C₆₀-এর নাম কী?</div><div class="a">Ans: Fullerene</div></div>
+    <div class="qa"><div class="q">Q. C₆₀-এর molecular mass কত?</div><div class="a">Ans: \[60\times12=720\]</div></div>
+    <div class="qa"><div class="q">Q. C₆₀-এ C-এর hybridization কী?</div><div class="a">Ans: \(sp^2\)</div></div>
+    <div class="qa"><div class="q">Q. Carbon-এর allotrope কী কী?</div><div class="a">Ans: Diamond, Graphite, Fullerene, Graphene</div></div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="section" id="s2">
+  <h2>২. Fullerene সম্পর্কিত</h2>
+  <div class="qa-wrap">
+    <div class="qa"><div class="q">Q. Fullerene-এর আবিষ্কারের সাথে কারা জড়িত?</div><div class="a">Ans: Robert Curl, Harold Kroto, Richard Smalley</div></div>
+    <div class="qa"><div class="q">Q. Fullerene-এর সবচেয়ে পরিচিত রূপ কী?</div><div class="a">Ans: \(C_{60}\)</div></div>
+    <div class="qa"><div class="q">Q. C₆₀ দেখতে কেমন?</div><div class="a">Ans: Football-এর মতো</div></div>
+    <div class="qa"><div class="q">Q. Fullerene-এ carbon-এর hybridization?</div><div class="a">Ans: \[sp^2\]</div></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="section" id="s3">
+  <h2>৩. Bond Energy</h2>
+  <div class="formula-block">
+    \[N-N=163\;kJ/mol\]
+    \[C-C=347\;kJ/mol\]
+  </div>
+  <div class="subhead">Bond energy-এর ক্রম</div>
+  <div class="boxed-line">\[C-C<C=C<C\equiv C\]</div>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. কোন bond বেশি শক্তিশালী?</div><div class="a">\[C\equiv C>C=C>C-C\]</div></div>
+    <div class="qa"><div class="q">Q. Bond order বাড়লে bond energy কী হয়?</div><div class="a">Ans: বাড়ে।</div></div>
+    <div class="qa"><div class="q">Q. Bond order বাড়লে bond length কী হয়?</div><div class="a">Ans: কমে।</div></div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="section" id="s4">
+  <h2>৪. Bond Length</h2>
+  <div class="formula-block">
+    \[C-C=0.154\,nm\]
+    \[C=C=0.134\,nm\]
+    \[C\equiv C=0.120\,nm\]
+  </div>
+  <div class="subhead">Bond length-এর ক্রম</div>
+  <div class="boxed-line">\[C-C>C=C>C\equiv C\]</div>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. সবচেয়ে ছোট bond কোনটি?</div><div class="a">Ans: \[C\equiv C\]</div></div>
+    <div class="qa"><div class="q">Q. সবচেয়ে বড় bond কোনটি?</div><div class="a">Ans: \[C-C\]</div></div>
+    <div class="qa"><div class="q">Q. Bond length-এর ক্রম লেখ।</div><div class="a">Ans: \[C-C>C=C>C\equiv C\]</div></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="section" id="s5">
+  <h2>৫. Alcohol</h2>
+  <div class="subhead">1° Alcohol</div>
+  <div class="formula-block">\[R-CH_2-OH\]</div>
+  <div class="subhead">2° Alcohol</div>
+  <div class="formula-block">\[R-CH(OH)-R\]</div>
+  <div class="subhead">3° Alcohol</div>
+  <div class="formula-block">\[R_3C-OH\]</div>
+
+  <div class="subhead">Example</div>
+  <ul>
+    <li>1°: \(CH_3CH_2OH\)</li>
+    <li>2°: \(CH_3-CH(OH)-CH_3\)</li>
+    <li>3°: \((CH_3)_3C-OH\)</li>
+  </ul>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. Primary alcohol কী?</div><div class="a">Ans: যে carbon-এর সাথে –OH যুক্ত, সেই carbon একটি carbon-এর সাথে যুক্ত থাকলে।</div></div>
+    <div class="qa"><div class="q">Q. Secondary alcohol কী?</div><div class="a">Ans: সেই carbon দুইটি carbon-এর সাথে যুক্ত থাকলে।</div></div>
+    <div class="qa"><div class="q">Q. Tertiary alcohol কী?</div><div class="a">Ans: সেই carbon তিনটি carbon-এর সাথে যুক্ত থাকলে।</div></div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="section" id="s6">
+  <h2>৬. Functional Group</h2>
+  <ul>
+    <li>Nitro → \(-NO_2\)</li>
+    <li>Amide → \(-CONH_2\)</li>
+    <li>Amine → \(-NH_2\)</li>
+    <li>Sulphonic acid → \(-SO_3H\)</li>
+    <li>Ester → \(-COOR\)</li>
+    <li>Carboxylic acid → \(-COOH\)</li>
+    <li>Acid anhydride → \(-CO-O-CO-\)</li>
+    <li>Ether → \(R-O-R\)</li>
+  </ul>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. –OH কোন functional group?</div><div class="a">Ans: Hydroxyl / Alcohol</div></div>
+    <div class="qa"><div class="q">Q. –CHO কোন functional group?</div><div class="a">Ans: Aldehyde</div></div>
+    <div class="qa"><div class="q">Q. &gt;C=O কোন functional group?</div><div class="a">Ans: Ketone</div></div>
+    <div class="qa"><div class="q">Q. –COOH কোন functional group?</div><div class="a">Ans: Carboxylic acid</div></div>
+    <div class="qa"><div class="q">Q. –COOR কোন functional group?</div><div class="a">Ans: Ester</div></div>
+    <div class="qa"><div class="q">Q. –CONH₂ কোন functional group?</div><div class="a">Ans: Amide</div></div>
+    <div class="qa"><div class="q">Q. –NH₂ কোন functional group?</div><div class="a">Ans: Amine</div></div>
+    <div class="qa"><div class="q">Q. –NO₂ কোন functional group?</div><div class="a">Ans: Nitro</div></div>
+    <div class="qa"><div class="q">Q. –SO₃H কোন functional group?</div><div class="a">Ans: Sulphonic acid</div></div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="section" id="s7">
+  <h2>৭. Fatty Acid</h2>
+  <div class="subhead">খাতায়:</div>
+  <div class="formula-block">\[CH_3-(CH_2)_{10}-COOH\]</div>
+  <p>এটি একটি fatty acid।</p>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. Fatty acid-এর functional group কী?</div><div class="a">Ans: \[-COOH\]</div></div>
+    <div class="qa"><div class="q">Q. Fatty acid কী?</div><div class="a">Ans: Long-chain carboxylic acid.</div></div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="section" id="s8">
+  <h2>৮. Acetic Acid</h2>
+  <div class="formula-block">\[CH_3-COOH\] অথবা \[CH_3COOH\]</div>
+  <p>Acetic acid-এর IUPAC নাম → Ethanoic acid</p>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. Acetic acid-এর formula কী?</div><div class="a">Ans: \[CH_3COOH\]</div></div>
+    <div class="qa"><div class="q">Q. Acetic acid-এর IUPAC নাম কী?</div><div class="a">Ans: Ethanoic acid</div></div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="section" id="s9">
+  <h2>৯. n-Butane ও Isobutane</h2>
+  <div class="subhead">n-Butane</div>
+  <div class="formula-block">\[CH_3-CH_2-CH_2-CH_3\]</div>
+  <div class="subhead">Isobutane</div>
+  <div class="formula-block">\[(CH_3)_3CH\]</div>
+
+  <div class="subhead">খাতায় melting point:</div>
+  <ul>
+    <li>n-butane → \(-138^\circ C\)</li>
+    <li>isobutane → \(-160^\circ C\)</li>
+  </ul>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. n-Butane ও isobutane কী ধরনের isomer?</div><div class="a">Ans: Chain isomer.</div></div>
+    <div class="qa"><div class="q">Q. \(C_4H_{10}\)-এর কয়টি structural isomer?</div><div class="a">Ans: 2টি।</div></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="section" id="s10">
+  <h2>১০. Tautomerism</h2>
+  <div class="subhead">খাতায় দেওয়া:</div>
+  <div class="formula-block">\[CH_3-CO-CH_3 \rightleftharpoons CH_3-C(OH)=CH_2\]</div>
+
+  <ul>
+    <li>Keto form → \(CH_3COCH_3\)</li>
+    <li>Enol form → \(CH_3C(OH)=CH_2\)</li>
+  </ul>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. Keto-enol tautomerism কী?</div><div class="a">Ans: Keto ও enol form-এর মধ্যে dynamic equilibrium-কে keto-enol tautomerism বলে।</div></div>
+    <div class="qa"><div class="q">Q. Tautomerism-এর জন্য কোন H প্রয়োজন?</div><div class="a">Ans: \(\alpha-H\)</div></div>
+    <div class="qa"><div class="q">Q. Acetone-এর enol form লেখ।</div><div class="a">\[CH_3C(OH)=CH_2\]</div></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="section" id="s11">
+  <h2>১১. Geometrical Isomerism</h2>
+  <div class="subhead">Cis</div>
+  <p>একই ধরনের group একই পাশে।</p>
+  <div class="subhead">Trans</div>
+  <p>একই ধরনের group বিপরীত পাশে।</p>
+</section>
+
+<!-- 12 -->
+<section class="section" id="s12">
+  <h2>১২. Maleic Acid ও Fumaric Acid</h2>
+  <div class="subhead">Maleic acid (cis form)</div>
+  <div class="formula-block">
+    \[HOOC\]
+    \[\quad\backslash CH=CH/\quad\]
+    \[HOOC\]
+  </div>
+  <p>খাতায়: \(mp\approx135^\circ C\)</p>
+
+  <div class="subhead">Fumaric acid (trans form)</div>
+  <p>\(mp\approx287^\circ C\)</p>
+
+  <div class="subhead">Short answer</div>
+  <div class="boxed-line">\(\text{Maleic = cis}\)</div>
+  <div class="boxed-line">\(\text{Fumaric = trans}\)</div>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. Maleic acid ও fumaric acid কী?</div><div class="a">Ans: Geometrical isomer.</div></div>
+    <div class="qa"><div class="q">Q. Maleic acid কোন isomer?</div><div class="a">Ans: cis</div></div>
+    <div class="qa"><div class="q">Q. Fumaric acid কোন isomer?</div><div class="a">Ans: trans</div></div>
+    <div class="qa"><div class="q">Q. কোনটির melting point বেশি?</div><div class="a">Ans: Fumaric acid.</div></div>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="section" id="s13">
+  <h2>১৩. Optical Isomerism</h2>
+  <div class="subhead">Chiral carbon</div>
+  <p>যে carbon-এর সাথে চারটি different group যুক্ত থাকে তাকে chiral/asymmetric carbon বলে।</p>
+
+  <div class="subhead">Example:</div>
+  <div class="formula-block">\[CH_3-CH(OH)-COOH\]</div>
+  <p>মাঝের carbon-এর সাথে: \(H\), \(OH\), \(CH_3\), \(COOH\) যুক্ত।</p>
+  <p>তাই এটি chiral carbon।</p>
+</section>
+
+<!-- 14 -->
+<section class="section" id="s14">
+  <h2>১৪. Optical Isomer-এর সংখ্যা</h2>
+  <p>যদি chiral carbon-এর সংখ্যা \(n\) হয়:</p>
+  <div class="boxed-line">\[2^n\]</div>
+  <ul>
+    <li>১টি chiral carbon → \(2^1=2\)</li>
+    <li>২টি → \(2^2=4\)</li>
+    <li>৩টি → \(2^3=8\)</li>
+    <li>৪টি → \(2^4=16\)</li>
+  </ul>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. 3টি asymmetric carbon থাকলে stereoisomer কত?</div><div class="a">\[2^3=8\]</div></div>
+    <div class="qa"><div class="q">Q. 4টি asymmetric carbon থাকলে?</div><div class="a">\[2^4=16\]</div></div>
+    <div class="qa"><div class="q">Q. 5টি থাকলে?</div><div class="a">\[2^5=32\]</div></div>
+    <div class="qa"><div class="q">Q. 6টি থাকলে?</div><div class="a">\[2^6=64\]</div></div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="section" id="s15">
+  <h2>১৫. Glucose</h2>
+  <div class="subhead">খাতায়:</div>
+  <div class="formula-block">\[C_6H_{12}O_6\]</div>
+
+  <div class="subhead">Open-chain glucose:</div>
+  <div class="formula-block">\[CHO-(CHOH)_4-CH_2OH\]</div>
+
+  <p>Chiral carbon: \(C_2,C_3,C_4,C_5\)</p>
+  <p>অর্থাৎ: \(n=4\)</p>
+  <p>তাই: \(2^4=16\)</p>
+
+  <div class="subhead">Answer</div>
+  <div class="boxed-line">\(\text{Glucose-এর chiral carbon}=4\)</div>
+  <div class="boxed-line">\(\text{Maximum stereoisomer}=16\)</div>
+</section>
+
+<!-- 16 -->
+<section class="section" id="s16">
+  <h2>১৬. Lactic Acid</h2>
+  <div class="formula-block">\[CH_3-CH(OH)-COOH\]</div>
+  <p>এখানে middle carbon-এর সাথে 4টি different group আছে।</p>
+  <p>তাই:</p>
+  <div class="boxed-line">\(1\text{ chiral carbon}\)</div>
+  <p>এবং: \(2^1=2\)</p>
+  <p>অর্থাৎ:</p>
+  <div class="boxed-line">\(2\text{ optical isomer}\)</div>
+</section>
+
+<!-- 17 -->
+<section class="section" id="s17">
+  <h2>১৭. Isomerism</h2>
+
+  <div class="subhead">Chain Isomerism</div>
+  <p>Carbon chain আলাদা।</p>
+  <p>Example: \(CH_3CH_2CH_2CH_3\) এবং \((CH_3)_3CH\)</p>
+
+  <div class="subhead">Position Isomerism</div>
+  <p>Functional group-এর position আলাদা।</p>
+  <p>Example: \(CH_3CH_2CH_2OH\) এবং \(CH_3CH(OH)CH_3\)</p>
+
+  <div class="subhead">Functional Isomerism</div>
+  <p>Functional group আলাদা।</p>
+  <p>Example: \(CH_3CH_2OH\) এবং \(CH_3OCH_3\)</p>
+  <p>দুটির formula: \(C_2H_6O\)</p>
+
+  <div class="subhead">Metamerism</div>
+  <p>একই functional group-এর দুই পাশে alkyl group-এর distribution আলাদা।</p>
+  <p>Example: \(CH_3-O-CH_2CH_2CH_3\) এবং \(CH_3CH_2-O-CH_2CH_3\)</p>
+</section>
+
+<!-- 18 -->
+<section class="section" id="s18">
+  <h2>১৮. Hückel Rule</h2>
+  <p>Aromatic compound-এর জন্য:</p>
+  <div class="boxed-line">\[4n+2\;\pi e^-\]</div>
+  <p>যেখানে: \(n=0,1,2,3,\cdots\)</p>
+  <p>তাই: \(2,\;6,\;10,\;14,\;18,\cdots\) π-electron হলে aromatic হতে পারে।</p>
+
+  <div class="subhead">Benzene</div>
+  <p>\(6\pi e^-\)</p>
+  <p>\(6=4(1)+2\)</p>
+  <p>তাই benzene aromatic।</p>
+</section>
+
+<!-- 19 -->
+<section class="section" id="s19">
+  <h2>১৯. Aromaticity</h2>
+  <div class="subhead">Aromatic হওয়ার শর্ত:</div>
+  <ol>
+    <li>Cyclic হতে হবে</li>
+    <li>Planar হতে হবে</li>
+    <li>Fully conjugated হতে হবে</li>
+    <li>\(4n+2\) π-electron থাকতে হবে</li>
+  </ol>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. Benzene-এ কতটি π-electron?</div><div class="a">\[6\]</div></div>
+    <div class="qa"><div class="q">Q. Benzene aromatic কেন?</div><div class="a">\[6=4(1)+2\] তাই Hückel rule মেনে চলে।</div></div>
+    <div class="qa"><div class="q">Q. Aromatic electron সংখ্যা কী কী হতে পারে?</div><div class="a">\[2,6,10,14,18,\cdots\]</div></div>
+  </div>
+</section>
+
+<!-- 20 -->
+<section class="section" id="s20">
+  <h2>২০. Antiaromatic</h2>
+  <p>যদি cyclic + planar + fully conjugated system-এ:</p>
+  <div class="boxed-line">\[4n\;\pi e^-\]</div>
+  <p>থাকে, তাহলে antiaromatic।</p>
+  <p>উদাহরণ হিসেবে: \(4\pi,\;8\pi,\;12\pi,\cdots\)</p>
+</section>
+
+<!-- 21 -->
+<section class="section" id="s21">
+  <h2>২১. Pyridine, Pyrrole, Furan, Thiophene</h2>
+
+  <div class="subhead">Pyridine</div>
+  <p>Six-membered aromatic ring + N. \(6\pi e^-\)</p>
+
+  <div class="subhead">Pyrrole</div>
+  <p>Five-membered ring + NH. N-এর lone pair aromaticity-তে অংশ নেয়।</p>
+
+  <div class="subhead">Furan</div>
+  <p>Five-membered ring + O. O-এর একটি lone pair aromaticity-তে অংশ নেয়।</p>
+
+  <div class="subhead">Thiophene</div>
+  <p>Five-membered ring + S. S-এর একটি lone pair aromaticity-তে অংশ নেয়।</p>
+</section>
+
+<!-- 22 -->
+<section class="section" id="s22">
+  <h2>২২. \(C_3H_6O\)</h2>
+  <p>Molecular formula: \(C_3H_6O\)</p>
+  <div class="subhead">DBE:</div>
+  <div class="formula-block">
+    \[DBE=\frac{2C+2-H}{2}\]
+    \[=\frac{2(3)+2-6}{2}\]
+    \[=1\]
+  </div>
+  <p>তাই একটি ring অথবা double bond থাকতে পারে।</p>
+
+  <div class="subhead">Possible examples:</div>
+  <ul>
+    <li>\(CH_3CH_2CHO\) — Propanal</li>
+    <li>\(CH_3COCH_3\) — Propanone</li>
+    <li>\(CH_2=CHCH_2OH\) — Allyl alcohol</li>
+  </ul>
+</section>
+
+<!-- 23 -->
+<section class="section" id="s23">
+  <h2>২৩. Wöhler Synthesis</h2>
+  <p>খাতায় reaction-এর জায়গায় এই reaction-এর concept এসেছে।</p>
+  <p>সঠিকভাবে:</p>
+  <div class="formula-block">\[NH_4OCN \xrightarrow{\Delta} NH_2CONH_2\]</div>
+  <div class="boxed-line">\(\text{Ammonium cyanate}\rightarrow\text{Urea}\)</div>
+
+  <div class="qa-wrap">
+    <div class="qa-title">Related Q&amp;A</div>
+    <div class="qa"><div class="q">Q. Urea-এর formula কী?</div><div class="a">\[NH_2CONH_2\]</div></div>
+    <div class="qa"><div class="q">Q. Wöhler synthesis-এ কী তৈরি হয়?</div><div class="a">Ans: Urea.</div></div>
+    <div class="qa"><div class="q">Q. Starting compound কী?</div><div class="a">Ans: Ammonium cyanate \((NH_4OCN)\)</div></div>
+  </div>
+</section>
+
+<!-- 24 -->
+<section class="section" id="s24">
+  <h2>২৪. Lead Chloride Reaction</h2>
+  <p>খাতায়:</p>
+  <div class="formula-block">\[Pb(NO_3)_2+2NH_4Cl \rightarrow PbCl_2+2NH_4NO_3\]</div>
+  <div class="subhead">Product</div>
+  <div class="boxed-line">\(PbCl_2\)</div>
+  <p>এটি precipitate হিসেবে পাওয়া যায়।</p>
+</section>
+
+<!-- EXTRA -->
+<section class="section" id="extra">
+  <h2>একদম সম্ভাব্য অতিরিক্ত প্রশ্ন-উত্তর</h2>
+
+  <div class="qa-wrap" style="border-top:none; margin-top:0; padding-top:0;">
+    <div class="qa"><div class="q">Q1. Carbon-এর ground-state electronic configuration?</div><div class="a">\[1s^2\,2s^2\,2p^2\]</div></div>
+    <div class="qa"><div class="q">Q2. Carbon-এর valency কত?</div><div class="a">\(4\)</div></div>
+    <div class="qa"><div class="q">Q3. sp hybridization-এর geometry?</div><div class="a">Linear, Bond angle: \(180^\circ\)</div></div>
+    <div class="qa"><div class="q">Q4. sp²-এর geometry?</div><div class="a">Trigonal planar, Bond angle: \(120^\circ\)</div></div>
+    <div class="qa"><div class="q">Q5. sp³-এর geometry?</div><div class="a">Tetrahedral, Bond angle: \(109.5^\circ\)</div></div>
+    <div class="qa"><div class="q">Q6. Alkane-এর general formula?</div><div class="a">\(C_nH_{2n+2}\)</div></div>
+    <div class="qa"><div class="q">Q7. Alkene-এর general formula?</div><div class="a">\(C_nH_{2n}\)</div></div>
+    <div class="qa"><div class="q">Q8. Alkyne-এর general formula?</div><div class="a">\(C_nH_{2n-2}\)</div></div>
+    <div class="qa"><div class="q">Q9. Alkane-এ carbon-এর hybridization?</div><div class="a">\(sp^3\)</div></div>
+    <div class="qa"><div class="q">Q10. Alkene-এ carbon-এর hybridization?</div><div class="a">\(sp^2\)</div></div>
+    <div class="qa"><div class="q">Q11. Alkyne-এ carbon-এর hybridization?</div><div class="a">\(sp\)</div></div>
+    <div class="qa"><div class="q">Q12. C–C, C=C, C≡C-এর bond strength?</div><div class="a">\(C-C<C=C<C\equiv C\)</div></div>
+    <div class="qa"><div class="q">Q13. C–C, C=C, C≡C-এর bond length?</div><div class="a">\(C-C>C=C>C\equiv C\)</div></div>
+    <div class="qa"><div class="q">Q14. \(C_4H_{10}\)-এর isomer সংখ্যা?</div><div class="a">\(2\)</div></div>
+    <div class="qa"><div class="q">Q15. \(C_5H_{12}\)-এর isomer সংখ্যা?</div><div class="a">\(3\)</div></div>
+    <div class="qa"><div class="q">Q16. \(C_6H_{14}\)-এর structural isomer সংখ্যা?</div><div class="a">\(5\)</div></div>
+    <div class="qa"><div class="q">Q17. \(C_2H_6O\)-এর functional isomer?</div><div class="a">\(CH_3CH_2OH\) and \(CH_3OCH_3\)</div></div>
+    <div class="qa"><div class="q">Q18. Chiral carbon কী?</div><div class="a">Ans: যে carbon-এর সাথে চারটি ভিন্ন group যুক্ত থাকে।</div></div>
+    <div class="qa"><div class="q">Q19. \(n\) chiral centre-এর maximum stereoisomer?</div><div class="a">\(2^n\)</div></div>
+    <div class="qa"><div class="q">Q20. 5 chiral centre হলে?</div><div class="a">\(2^5=32\)</div></div>
+    <div class="qa"><div class="q">Q21. Hückel rule?</div><div class="a">\(4n+2\)</div></div>
+    <div class="qa"><div class="q">Q22. Benzene-এর π-electron?</div><div class="a">\(6\)</div></div>
+    <div class="qa"><div class="q">Q23. Maleic acid কী?</div><div class="a">cis</div></div>
+    <div class="qa"><div class="q">Q24. Fumaric acid কী?</div><div class="a">trans</div></div>
+    <div class="qa"><div class="q">Q25. কোনটি বেশি stable—cis না trans?</div><div class="a">সাধারণভাবে: trans</div></div>
+    <div class="qa"><div class="q">Q26. Keto-enol tautomerism-এর জন্য কী দরকার?</div><div class="a">\(\alpha-H\)</div></div>
+    <div class="qa"><div class="q">Q27. Glucose-এর formula?</div><div class="a">\(C_6H_{12}O_6\)</div></div>
+    <div class="qa"><div class="q">Q28. Glucose-এর open-chain chiral carbon?</div><div class="a">\(4\)</div></div>
+    <div class="qa"><div class="q">Q29. Glucose-এর maximum stereoisomer?</div><div class="a">\(2^4=16\)</div></div>
+    <div class="qa"><div class="q">Q30. Lactic acid-এর chiral carbon?</div><div class="a">\(1\)</div></div>
+    <div class="qa"><div class="q">Q31. Lactic acid-এর stereoisomer?</div><div class="a">\(2^1=2\)</div></div>
+    <div class="qa"><div class="q">Q32. Fullerene-এর formula?</div><div class="a">\(C_{60}\)</div></div>
+    <div class="qa"><div class="q">Q33. C₆₀-এর molecular mass?</div><div class="a">\(720\)</div></div>
+    <div class="qa"><div class="q">Q34. C₆₀-এর hybridization?</div><div class="a">\(sp^2\)</div></div>
+  </div>
+
+  <a class="top-link" href="#s1">↑ উপরে ফিরে যাও</a>
+</section>
+
+<footer>
+  এভাবে পড়লে খাতার suggestion-এর মূল short-answer format-টাই থাকবে, কিন্তু তার পাশে পরীক্ষায় ঘুরিয়ে দিতে পারে এমন related প্রশ্নগুলোও থাকবে।
+</footer>
+
+</body>
+                                                                          </html>
